@@ -19,20 +19,20 @@ The objective is to transform sales data into meaningful visual insights that ca
 
 ## Technologies Used
 
-- **Power BI Desktop** – Dashboard development and visualization.
+- **Power BI Desktop** – Dashboard development and data visualization.
 - **SQL Server** – Database management and SQL queries.
 - **SQL Server Management Studio (SSMS)** – Database operations.
 - **Power Query** – Data cleaning and transformation.
 - **DAX** – Calculated measures and KPI development.
-- **Microsoft Excel / CSV** – Dataset handling.
+- **Microsoft Excel / CSV** – Dataset handling and preparation.
 
 ## Dataset
 
 The project uses an electronic sales dataset covering festive-season transactions in India.
 
-The dataset supports analysis of sales, profit, products, customer behaviour, payments, delivery, returns, and cancellations.
+**Dataset File:** `Indian_Festival_Sales_Enriched_Final.csv`
 
-**Dataset:** `Indian_Festival_Sales_Enriched_Final.csv`
+The dataset supports analysis of sales, profit, products, customer behaviour, payments, delivery, returns, and cancellations.
 
 ## Project Methodology
 
@@ -47,7 +47,7 @@ The dataset supports analysis of sales, profit, products, customer behaviour, pa
 
 ## Dashboard Pages
 
-The Power BI report contains seven pages:
+The Power BI report contains seven interactive pages:
 
 1. **Home Page** – Project introduction and navigation.
 2. **Executive Summary** – Overall sales performance and key metrics.
@@ -59,6 +59,8 @@ The Power BI report contains seven pages:
 
 ## Key Performance Indicators (KPIs)
 
+The dashboard includes the following KPIs:
+
 - Profit per Order
 - Average Delivery Days
 - Cancellation Rate
@@ -67,33 +69,52 @@ The Power BI report contains seven pages:
 
 ## Dashboard Screenshots
 
-### Home Page
-![Home Page](Screenshots/HOME%20PAGE.jpg)
+### 1. Home Page
 
-### Executive Summary
-![Executive Summary](Screenshots/Executive%20Summary.jpg)
+![Home Page](Screenshots/HOME%20PAGE%20.jpg)
 
-### Festive Impact Analysis
-![Festive Impact](Screenshots/Festive%20Impact.jpg)
+### 2. Executive Summary
 
-### Geo-Spatial Sales Analysis
-![Geo-Spatial Sales Analysis](Screenshots/Geo-Spatial%20Sales%20Analysis.jpg)
+![Executive Summary](Screenshots/Executive%20Summary%20.jpg)
 
-### Product Performance
-![Product Performance](Screenshots/Product%20Performance.jpg)
+### 3. Festive Impact Analysis
 
-### Payment and Platform Analysis
-![Payment and Platform](Screenshots/Payment%20%26%20Platform.jpg)
+![Festive Impact](Screenshots/Festive%20Impact%20.jpg)
 
-### Return and Cancellation Analysis
+### 4. Geo-Spatial Sales Analysis
+
+![Geo-Spatial Sales Analysis](Screenshots/Geo-Spatial%20Sales%20Analysis%20.jpg)
+
+### 5. Product Performance and Pricing
+
+![Product Performance](Screenshots/Product%20Performance%20.jpg)
+
+### 6. Payment and Platform Analysis
+
+![Payment and Platform](Screenshots/Payment%20%26%20Platform%20.jpg)
+
+### 7. Return and Cancellation Analysis
+
 ![Return and Cancellation](Screenshots/Return%20%26%20Cancellation.jpg)
 
 ## Project Files
 
-- [Power BI Dashboard](PowerBI/Festive%20Gadget%20Gain.pbix)
-- [Dataset](Dataset/Indian_Festival_Sales_Enriched_Final.csv)
-- [Detailed Project Documentation](Documentation/Festive%20Gadget%20Gain%20Documentation.pdf)
-- [Project Presentation](Presentation/Festive%20Gadget%20Gain%20PPT.pdf)
+| File | Description |
+|---|---|
+| [Power BI Dashboard](PowerBI/Festive%20Gadget%20Gain.pbix) | Interactive Power BI report |
+| [Dataset](Dataset/Indian_Festival_Sales_Enriched_Final.csv) | Project dataset |
+| [Detailed Project Documentation](Documentation/Festive%20Gadget%20Gain%20Documentation.pdf) | Complete project documentation |
+| [Project Presentation](Presentation/Festive%20Gadget%20Gain%20PPT.pdf) | Project presentation |
+
+## How to Open the Project
+
+1. Open the `PowerBI` folder in this repository.
+2. Download `Festive Gadget Gain.pbix`.
+3. Open the downloaded file using Microsoft Power BI Desktop.
+4. If required, update the dataset source path in Power BI.
+5. Explore the different dashboard pages and interactive visuals.
+
+**Note:** Microsoft Power BI Desktop is required to open and interact with the PBIX file.
 
 ## Repository Structure
 
@@ -113,12 +134,12 @@ Festive-Gadget-Gains-PowerBI-Analysis/
 │   └── Festive Gadget Gain PPT.pdf
 │
 ├── Screenshots/
-│   ├── HOME PAGE.jpg
-│   ├── Executive Summary.jpg
-│   ├── Festive Impact.jpg
-│   ├── Geo-Spatial Sales Analysis.jpg
-│   ├── Product Performance.jpg
-│   ├── Payment & Platform.jpg
+│   ├── HOME PAGE .jpg
+│   ├── Executive Summary .jpg
+│   ├── Festive Impact .jpg
+│   ├── Geo-Spatial Sales Analysis .jpg
+│   ├── Product Performance .jpg
+│   ├── Payment & Platform .jpg
 │   └── Return & Cancellation.jpg
 │
 └── README.md
@@ -133,12 +154,13 @@ This project was collaboratively developed by the following four team members, w
 | 1 | Gauri Shamsundar Deshmukh | Equal contribution |
 | 2 | Swarali Vilas Dhavane | Equal contribution |
 | 3 | Yogeshwari Subhash Deokar | Equal contribution |
-| 4 | Swapnil Samadhan Gaikwad| Equal contribution |
+| 4 | Swapnil Samadhan Gaikwad | Equal contribution |
 
 All four members contributed equally to project planning, data analysis, dashboard development, and project documentation.
 
-**Original Group Repository:**  
-[Festive Gadget Gains – Original Repository](https://github.com/Swapnil-Gaikwad17/Festive-Gadget-Gains-Analysis)
+**Original Group Repository:**
+
+[F estive Gadget Gains – Original Repository](https://github.com/Swapnil-Gaikwad17/Festive-Gadget-Gains-Analysis)
 
 ## Conclusion
 
@@ -148,6 +170,8 @@ It provided practical experience in data preparation, data modelling, analytical
 
 ---
 
-**Project Type:** Academic / Collaborative Data Analytics Project  
-**Domain:** Electronic Sales Analysis  
+**Project Type:** Academic / Collaborative Data Analytics Project
+
+**Domain:** Electronic Sales Analysis
+
 **Visualization Tool:** Microsoft Power BI
